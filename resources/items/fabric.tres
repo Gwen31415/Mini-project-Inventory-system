@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="Item" format=3 uid="uid://cyy20bxmckos0"]
+
+[ext_resource type="Script" uid="uid://dupprhhjomy1g" path="res://scripts/item.gd" id="1_qqgx5"]
+
+[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_qqgx5"]
+size = Vector2(64, 32)
+
+[resource]
+script = ExtResource("1_qqgx5")
+id = "fabric"
+item_name = "Tissu"
+weight = 0.05
+max_stack = 15
+shape = Vector2i(2, 1)
+icon = SubResource("PlaceholderTexture2D_qqgx5")
+metadata/_custom_type_script = "uid://dupprhhjomy1g"

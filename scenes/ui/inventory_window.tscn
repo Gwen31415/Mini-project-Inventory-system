@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://caonunhil6rbu"]
+
+[ext_resource type="Script" uid="uid://bygvdmfrmu27m" path="res://scripts/inventory_window.gd" id="1_m77y8"]
+
+[node name="InventoryWindow" type="Panel" unique_id=56917557]
+script = ExtResource("1_m77y8")
+
+[node name="Items" type="Control" parent="." unique_id=112387424]
+anchors_preset = 0

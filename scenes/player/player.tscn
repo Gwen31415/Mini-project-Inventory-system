@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://bx553owv64uoi"]
+
+[ext_resource type="Script" uid="uid://dy34g0iqv36cw" path="res://scripts/player.gd" id="1_8afob"]
+[ext_resource type="Script" uid="uid://ijsx2wj168w8" path="res://scripts/inventory.gd" id="2_dovo2"]
+
+[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_8afob"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_n4fon"]
+size = Vector2(22, 16)
+
+[node name="CharacterBody2D" type="CharacterBody2D" unique_id=118255020]
+script = ExtResource("1_8afob")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=913571176]
+scale = Vector2(20, 29.999998)
+texture = SubResource("PlaceholderTexture2D_8afob")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=463009919]
+position = Vector2(0, 8)
+shape = SubResource("RectangleShape2D_n4fon")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=202595139]
+
+[node name="Inventory" type="Node" parent="." unique_id=2017370352]
+script = ExtResource("2_dovo2")
+metadata/_custom_type_script = "uid://ijsx2wj168w8"

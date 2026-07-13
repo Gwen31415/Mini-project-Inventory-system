@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="Item" format=3 uid="uid://dt2j81oci7ctg"]
+
+[ext_resource type="Script" uid="uid://dupprhhjomy1g" path="res://scripts/item.gd" id="1_34jg2"]
+
+[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_jj4s7"]
+size = Vector2(32, 96)
+
+[resource]
+script = ExtResource("1_34jg2")
+id = "branch"
+item_name = "Branche"
+weight = 0.1
+max_stack = 20
+shape = Vector2i(1, 3)
+icon = SubResource("PlaceholderTexture2D_jj4s7")
+metadata/_custom_type_script = "uid://dupprhhjomy1g"

@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="Item" format=3 uid="uid://ct40a5k88ogh8"]
+
+[ext_resource type="Script" uid="uid://dupprhhjomy1g" path="res://scripts/item.gd" id="1_6cmnq"]
+
+[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_65yxv"]
+size = Vector2(64, 64)
+
+[resource]
+script = ExtResource("1_6cmnq")
+id = "rock"
+item_name = "Pierre"
+weight = 0.5
+max_stack = 10
+shape = Vector2i(2, 2)
+icon = SubResource("PlaceholderTexture2D_65yxv")
+metadata/_custom_type_script = "uid://dupprhhjomy1g"

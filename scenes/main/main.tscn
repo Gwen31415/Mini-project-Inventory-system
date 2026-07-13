@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://cp21r12l2am0v"]
+
+[ext_resource type="PackedScene" uid="uid://bx553owv64uoi" path="res://scenes/player/player.tscn" id="1_hyk8p"]
+[ext_resource type="Script" uid="uid://w2jt22c8rufv" path="res://scripts/main.gd" id="1_l3cfh"]
+[ext_resource type="PackedScene" uid="uid://2jp6smjljehf" path="res://scenes/entities/chest.tscn" id="3_k2fmo"]
+
+[node name="Node 2D" type="Node2D" unique_id=308118927]
+script = ExtResource("1_l3cfh")
+
+[node name="Entity" type="Node" parent="." unique_id=110227433]
+
+[node name="Player" parent="Entity" unique_id=118255020 instance=ExtResource("1_hyk8p")]
+
+[node name="Storage" type="Node" parent="." unique_id=1164332321]
+
+[node name="Chest" parent="Storage" unique_id=1988435254 instance=ExtResource("3_k2fmo")]
+
+[node name="Chest2" parent="Storage" unique_id=1004591408 instance=ExtResource("3_k2fmo")]
+position = Vector2(120, 450)
+
+[node name="UiLayer" type="CanvasLayer" parent="." unique_id=1453125715]
+
+[node name="UiStorage" type="Node" parent="UiLayer" unique_id=1619114925]
